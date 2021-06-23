@@ -3,7 +3,7 @@
 ```
 
 | column name   | data type | details               |
-| ------------- | ----------|-----------------------|
+| :-------------: | ----------|-----------------------|
 | id            | integer   | not null, primary key |
 | email         | string    | not null, unique      |
 | password      | string    | not null              |
@@ -12,6 +12,7 @@
 
 # followers 
 ```
+
 | column name   | data type | details               |
 | ------------- | ----------|-----------------------|
 | id            | integer   | not null, primary key |
