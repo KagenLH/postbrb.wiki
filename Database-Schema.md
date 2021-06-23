@@ -75,13 +75,13 @@
 ```
 # story categories 
 
-```
+
 | column name   | data type | details               |
 | ------------- | ----------|-----------------------|
 | id            | integer   | not null, primary key |
 | story_id      | integer   | not null              |
 | category_id   | integer   | not null              |
-```
+
 
 | Column 1 Header | Column 2 Header | Column 3 Header |
 | --------------- | --------------- | --------------- |
