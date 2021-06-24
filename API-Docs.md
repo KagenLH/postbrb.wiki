@@ -15,5 +15,5 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A logged-in user can follow or unfollow another user with visible confirmation without causing a refresh/redirect.
   
-  * `POST /api/follow/:id/
-  * `DELETE /api/follow/:id/
+  * `POST /api/follow/:id/`
+  * `DELETE /api/follow/:id/`
