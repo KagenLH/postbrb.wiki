@@ -4,12 +4,12 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Applaud
 
-* A logged-in user can clap or un-clap a story or comment with visible confirmation without causing a refresh/redirect.
+* A logged-in user can clap or un-appluad a story or comment with visible confirmation without causing a refresh/redirect.
   
   * `PATCH /api/stories/:id/applaud`
-  * `POST /api/stories/:id/:commentId/applaud`
+  * `PATCH /api/stories/:id/comment/applaud`  
   * `PATCH /api/stories/:id/applaud/undo`
-  * `DELETE /api/stories/:id/applaud`
+  * `PATCH /api/stories/:id/comment/applaud/undo`
 
 ## Follow/UnFollow another user
 
@@ -22,5 +22,3 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * `POST /api/stories/:id/comment`  
 * `DELETE /api/stories/:id/comment`
-* `PATCH /api/stories/:id/comment/applaud`  
-* `PATCH /api/stories/:id/comment/applaud/undo`
