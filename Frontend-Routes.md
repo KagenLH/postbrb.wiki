@@ -55,14 +55,14 @@ This page displays individual stories with associated comments and claps, as wel
 
 
 APIs
-* `PATCH /users/:id/follow`
-* `PATCH /users/:id/follow/undo`
-* `PATCH /stories/:id/applaud`
-* `PATCH /stories/:id/applaud/undo`
-* `POST /stories/:id/comment`  
-* `DELETE /stories/:id/comment`
-* `PATCH /stories/:id/comment/applaud`  
-* `PATCH /stories/:id/comment/applaud/undo`
+* `PATCH /api/users/:id/follow`
+* `PATCH /api/users/:id/follow/undo`
+* `PATCH /api/stories/:id/applaud`
+* `PATCH /api/stories/:id/applaud/undo`
+* `POST /api/stories/:id/comment`  
+* `DELETE /api/stories/:id/comment`
+* `PATCH /api/stories/:id/comment/applaud`  
+* `PATCH /api/stories/:id/comment/applaud/undo`
 
 
 
@@ -76,7 +76,7 @@ This page displays an individual user with associated stories and followers, as 
 * `GET /stories/:id`                 view that exact story
 * `GET /`                            return to home
 * `GET /users/:id` 
-* `GET /users/:id/followers 
+* `GET /users/:id/followers`
 
 API 
 
