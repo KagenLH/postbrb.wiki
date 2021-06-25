@@ -17,43 +17,60 @@ This page displays a signup form.
 
 ### Sign up page
 
-* `GET /signup`
-* `POST /signup`
+* `GET /user/signup`
+* `POST /user/signup`
 * `GET /user/login`         Reroutes to log in form 
-                            do we need user/...?
+                         
 ## `/`
 
 This page displays the five most recent stories and their claps, as well as a navigation bar with login/signup or logout buttons.  Each story can be clicked on to view its specified page.
 
 * `GET /`
-* `GET /stories`       new page to write a story
-* `GET /stories/:id`   view that exact story
-* `GET /login`
-* `GET /signup`
-* `POST /logout`
+* `GET /user/stories`       new page to write a story, user needs to be signed in for access
+* `GET /stories/:id`        view that exact story
+* `GET /user/login`         log in
+* `GET /user/signup`        sign up
+* `POST /user/logout`       log out
 
-## `/Stories`
+
+## `/user/stories`
 
 This page displays a form with which a logged in user can craft a new Story, as well as a navigation bar with login/signup or logout buttons. If the user changes their mind, they can tap cancel and be redirected to the main page.
 
-* `POST /stories`
-* `GET /login`
-* `GET /signup`          dont think we need this since user is already logged in 
+* `POST /stories` 
+* `GET /`                return to home page, cancel button
 * `POST /logout`
-* `POST /follow`
-* `POST /applaud`
-* `POST /applaud/undo`
+
 
 ## `/stories/:id`
 
-This page displays individual stories with associated comments and claps, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the story, this page also displays an update and delete button.  Logged in users can clap the story and comments on this page, and can post comments.  The logged in owners of those comments can update or delete them.
+This page displays individual stories with associated comments and claps, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the story, this page also displays an update and delete button.  Logged in users can clap the story and comments on this page, and can post comments.  The logged in owners of those comments can update or delete them. 
 
-* `GET /fauxtweets/:id`
-* `POST /fauxtweets/:id/fauxlikes`
-* `DELETE /fauxtweets/:id/fauxlikes`
-* `POST /fauxtweets/:id/fauxcomments`
-* `DELETE /fauxtweets/:id/fauxcomments`
+* `GET /user/login`         log in
+* `GET /user/signup`        sign up
+* `POST /user/logout`       log out
 
-## `/users/:id`
+APIs
+* `PATCH /stories/:id/follow`
+* `PATCH /stories/:id/follow/undo`
+* `PATCH /stories/:id/applaud`
+* `PATCH /stories/:id/applaud/undo`
+* `POST /stories/:id/comment`  
+* `DELETE /stories/:id/comment`
+* `PATCH /stories/:id/comment/applaud`  
+* `PATCH /stories/:id/comment/applaud/undo`
 
-this page displays 
+
+## `/user/:id`
+
+This page displays an individual user with associated stories and followers, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the story, this page also displays an update and delete button. Logged in users can clap the story and comments on this page, and can post comments.  The logged in owners of those comments can update or delete them. 
+
+* `GET /user/login`                  log in
+* `POST /user/logout`                log out
+* `GET /user/:id/stories/:id`        view that exact story
+
+
+
+## `/user/:id/stories`
+
+
