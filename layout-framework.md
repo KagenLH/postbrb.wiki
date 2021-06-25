@@ -78,7 +78,7 @@ This page displays an individual user with associated stories and followers, as 
 * `GET /users/:id` 
 * `GET /users/:id/followers`
 
-API 
+APIs 
 
 * `PATCH /api/users/:id/follow`
 * `PATCH /api/users/:id/follow/undo`
