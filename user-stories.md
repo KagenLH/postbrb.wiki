@@ -77,33 +77,49 @@
 
 ## Comments
 
-### Create Comment 
+### Create Comment
 
 * As a logged-in user, I want to be able to post comments on other users stories.
-  * When I'm on the `/stories/:id' page:
-    * I can write and submit a commit on the designated add comment form under the story.
-      * So that I can share my thoughts with the author and other users that read this story 
+* So that I can share my thoughts with the author and other users that read this story
+  * I can post comments by clicking on the comment icon. It will not redirect me to another page, instead a side pop up will show up on the right side of the page so that I can also scroll and reread the story while thinking of a comment.
+  * When I'm on the `/stories/:id' page:`
+    * I can write and submit a comment on the designated add comment form
+        * My comment will be written on a text box. I can also bold and or italicize my text.
+        * My comment will be posted once I hit the submit button, else I can hit the cancel button if I decided that I don't want to comment anymore.
+    * Once I posted my comment it will show up on the comment section. 
+
 
 ### Viewing Comments
 
 * As a logged in _or_ logged out user, I want to be able to view all comments on the story I am viewing currently.
   * When I'm on the `/stories/:id` page:
-    * I can view the all attached to that story.
-      * So that I can read the thoughts that other users have on that story.
+    * I can click on the comment icon and view all comments so that I can read the thoughts that other users have on that story.
+      * If I want to see the most relevent comment, there is a dropdown where I can select most relevent. If I want to see the most recent comment, I 
+     can select most recent from the drop down. Based on my selection from the drop down, the comments will be reorganize in the order I selected.
+    * you can see who posted the comment based on the usernames.    
+    * I can also see the comment I wrote, If I posted a comment on that story. I can tell if it is my comment by my username and the `you` next to my 
+      username to indicate that it is my comment.
 
 ### Updating Comment
 
-* As a logged-in user, I want to be able to edit my comment by clicking the Edit button associated with the comment when on the `/stories/:id` page.
+* As a logged-in user, I want to be able to edit my comment by clicking the `Edit This Response` drop down selection associated with my comment when on the comment section of the `/stories/:id` page.
   * When I'm on the `/stories/:id` page:
-    * I can click "Edit" to make permanent changes to the comment I have posted.
+    * I select the edit from the drop down selection, the textbox with my comment will show up indicating that I can start editing my comment on that 
+     textbox. If I decided not to edit once I click on the edit button, I can just click cancel and no change will be made.
+    * Once I finished editing my comment, I can click "Update" to make permanent changes to the comment I have posted.
       * So that I can fix any errors I make in my comments.
 
-### Deleting Comments 
+### Deleting Comments
 
 * As a logged-in user, I want to be able to delete my Comments by clicking a Delete button associated with the comment somewhere on the story page.
   * When I'm on the `/stories/:id` page:
     * I can click "Delete" to permanently delete a comment I have posted.
       * So that when I would like to delete a comment  I've written, I can easily remove it.
+    * Once I click delete, there will be a confirmation of if I want to delete the reponse because once deleted it will be gone forever.
+        * On the confirmation popup,  if I decided that I do not want to delete, I can click on the cancel button. Then, it will redirect me back to 
+           the comment section where I can still see my comment.
+        * On the confirmation popup, If I decided that yes I want to actually delete my comment, I will click on the `delete response` button which 
+            will delete my comment permanently and then redirect me back to the comment section. 
 
 ## Applauds
 
