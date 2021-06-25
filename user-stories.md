@@ -43,18 +43,20 @@
 ### Create Story
 
 * As a logged-in user, I want to be able to post new stories making me an author.
-  * When I'm on the `/new story page:
+  * When I'm on the `/stories/new/` page:
     * I can write and submit a new Story.
       * So that I can share my story with my other postbrb users.
-        * if I submit a story without a title I want an error to notify my. If i submit a story with no content, I want and error to notify me
+      * If I submit a story without a title I want an error to notify me. If i submit a story with no content, I want an error to notify me.
+      * When I submit my story successfully with no errors, I want to be redirected to the page of my new posted story
 
 
 ### Viewing Stories
 
 * As a logged in _or_ logged out user, I want to be able to view the stories for categories I am interested in/search for a category I am interested in and access stories under that category.
-  * When I'm on the `/stories` page:
-    * I can view the 5 most related stories.
-      * So that I can read and share my thoughts with the author/user-base of the story.
+    * When I'm on the `/stories` page:
+        * I can view the 5 most related stories.
+      * So that I can see what new is available to read in the PostBrb community.
+      * If I click on a card for one of the stories, I want to be directed to the page for that story so that I can read it.
 
 * As a logged-in/logged-out user/general user, I want to be able to view a specific story and its associated comments and claps.
   * When I'm on the `/stories/:id` page:
@@ -67,6 +69,9 @@
   * When I'm on the `/stories/:id`, or `/users/:id/stories` pages:
     * I can click "Edit" to make permanent changes to the story I have posted.
       * So that I can fix any errors I make in my stories.
+    * If I don't make any changes to my story in the edit form, the submit button should be greyed out. 
+    * If I try to submit the edited story without a title or with empty content, I should receive an error.
+    * If I receive an error when I attempt to submit the edit story form, the contents of the form from my previous submission should be refilled into the fields again so that I don't have to type it all again.
 
 ### Deleting Stories 
 
@@ -74,6 +79,7 @@
   * When I'm on the `/stories/:id`, or `/users/:id/stories` pages:
     * I can click "Delete" to permanently delete a story I have posted.
       * So that when I would like to delete a story I've written, I can easily remove it.
+    * When I click "Delete", I should be presented with a confirmation question confirming that I really want to permanently delete my story.
 
 ## Comments
 
