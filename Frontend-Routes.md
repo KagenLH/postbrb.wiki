@@ -20,46 +20,50 @@ This page displays a signup form.
 * `GET /users/signup`
 * `POST /users/signup`
 * `GET /users/login`         Reroutes to log in form 
+* `POST /users/login`
                          
-## `/`
+## `/` 
 
 This page displays the five most recent stories and their claps, as well as a navigation bar with login/signup or logout buttons.  Each story can be clicked on to view its specified page.
 
 * `GET /`
-* `GET /users/stories`       new page to write a story, user needs to be signed in for access
+* `GET /stories/new`       (logged in)
 * `GET /stories/:id`        view that exact story
 * `GET /users/login`         log in
 * `GET /users/signup`        sign up
-* `POST /users/logout`       log out
+* `POST /users/logout`       log out referesh 
+* `GET /users/:id`
 
+## `/stories/new`
 
-## `/user/stories`
-
-This page displays a form with which a logged in user can craft a new Story, as well as a navigation bar with logout button. If the user changes their mind, they can tap cancel and be redirected to the main page.
+This page displays a form with which a logged-in user can craft a new Story, as well as a navigation bar with a logout button. If the user changes their mind, they can tap cancel and be redirected to the main page.
 
 * `POST /stories` 
 * `GET /`                return to home page, cancel button
-* `POST /logout`
+* `POST /logout`         redirect to homepage 
 
 
 ## `/stories/:id`
 
-This page displays individual stories with associated comments and claps, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the story, this page also displays an update and delete button. Logged in users can clap the story and comments on this page, and can post comments. The logged in owners of those comments can update or delete them. 
+This page displays individual stories with associated comments and claps, as well as a navigation bar with login/signup or logout buttons.  If the logged-in user owns the story, this page also displays an update and delete button. Logged in users can clap the story and comments on this page, and can post comments. The logged-in owners of those comments can update or delete them. 
 
-* `GET /users/login`         log in
-* `GET /users/signup`        sign up
-* `POST /users/logout`       log out
-* `GET /`                   return to home
+* `GET /users/login`         log in if not logged in
+* `GET /users/signup`        sign up if not logged in 
+* `POST /users/logout`       log out if logged in 
+* `GET /`                     return to home
+* `GET /users/:id`
+
 
 APIs
-* `PATCH /stories/:id/follow`
-* `PATCH /stories/:id/follow/undo`
+* `PATCH /users/:id/follow`
+* `PATCH /users/:id/follow/undo`
 * `PATCH /stories/:id/applaud`
 * `PATCH /stories/:id/applaud/undo`
 * `POST /stories/:id/comment`  
 * `DELETE /stories/:id/comment`
 * `PATCH /stories/:id/comment/applaud`  
 * `PATCH /stories/:id/comment/applaud/undo`
+
 
 
 ## `/users/:id`
@@ -72,8 +76,9 @@ This page displays an individual user with associated stories and followers, as 
 * `GET /stories/:id`                 view that exact story
 * `GET /`                            return to home
 * `GET /users/:id` 
+* `GET /users/:id/followers 
 
+API 
 
-## `/users/:id/stories`
-
-
+* `PATCH /users/:id/follow`
+* `PATCH /users/:id/follow/undo`
