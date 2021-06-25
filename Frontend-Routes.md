@@ -49,6 +49,7 @@ This page displays individual stories with associated comments and claps, as wel
 * `GET /user/login`         log in
 * `GET /user/signup`        sign up
 * `POST /user/logout`       log out
+* `GET /`                   return to home
 
 APIs
 * `PATCH /stories/:id/follow`
@@ -63,12 +64,14 @@ APIs
 
 ## `/user/:id`
 
-This page displays an individual user with associated stories and followers, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the story, this page also displays an update and delete button. Logged in users can clap the story and comments on this page, and can post comments.  The logged in owners of those comments can update or delete them. 
+This page displays an individual user with associated stories and followers, as well as a navigation bar with login/signup or logout buttons. The user can go back to the home page by clicking the logo at the top. The user can view the stories or followers by clicking on them from the list. 
 
 * `GET /user/login`                  log in
+* `GET /user/signup`                 sign up
 * `POST /user/logout`                log out
-* `GET /user/:id/stories/:id`        view that exact story
-
+* `GET /stories/:id`                 view that exact story
+* `GET /`                            return to home
+* `GET /user/:id` 
 
 
 ## `/user/:id/stories`
