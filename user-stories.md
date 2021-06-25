@@ -169,7 +169,7 @@
       * When I’m on the `/user/:id`
       *The following is automatically visible next to the author’s name whom I had followed previously. Once I click the following button, it 
        is reverted back to the follow option giving me the option  to follow again at a later time 
-      *This gives me the option to choose who I want to continue to follow or not. Altering my recommended me categories
+      *This gives me the option to choose who I want to continue to follow or not. Altering my recommended categories
 
 ### view followers 
 
@@ -182,12 +182,12 @@
 ### block-user // optional 
 
 *As a logged-in user, I want the option to block users if I feel the need to. 
-    *When I’m on the `/user/:id` 
+    *When I’m on the `/users/:id` 
     *The block user button is accessible when accessing the author page 
     *This  gives me the opportunity to create a safe space
 
 ## view following // optional 
 
-* As a logged in user or demo user, I want to be able to see the amount of users the author in question is following 
-When i’m on the users/:id/about/` The amount of users the author is following is displayed next to the amount of followers the users has 
+* As a logged in user or demo user, I want to be able to see the number of users the author in question is following 
+When I’m on the users/:id/about/` The number of users the author is following is displayed next to the number of followers the users have 
 This allows me to explore what user this author is inspired by
