@@ -52,6 +52,7 @@ This page displays individual stories with associated comments and claps, as wel
 * `POST /users/logout`       log out if logged in 
 * `GET /`                     return to home
 * `GET /users/:id`
+* `GET /stories/:id/edit`
 
 
 APIs
@@ -64,6 +65,14 @@ APIs
 * `PATCH /api/stories/:id/comment/applaud`  
 * `PATCH /api/stories/:id/comment/applaud/undo`
 
+
+## `/stories/:id/edit`
+
+This page displays a form with which a logged-in user can edit their Story, as well as a navigation bar with a logout button. If the user changes their mind, they can tap cancel and be redirected to the main page.
+
+* `POST /stories/:id/edit` 
+* `POST /users/logout`        log out if logged in 
+* `GET /`                     return to home
 
 
 ## `/users/:id`
