@@ -105,30 +105,58 @@
     * I can click "Delete" to permanently delete a comment I have posted.
       * So that when I would like to delete a comment  I've written, I can easily remove it.
 
-## Claps
+## Applauds
 
-### Add Clap 
+### Add appluad 
 
-* As a logged-in user, I want to be able to clap on other users stories or comments on that story.
+* As a logged-in user, I want to be able to clap on other users' stories or comments on that story.
   * When I'm on the `/stories/:id' page:
-    * I can click a clap icon to add a clap on a specific story or comment
+    * I can click a clap icon to add a clap on a specific story or comment. The applaud icon is then highlighted. 
+    * as a user I can 
       * So that I can express my enthusiasm for the story or comment with the author and other users that read this story 
 
-### View Claps
+### View applauds
 
-* As a logged in _or_ logged out user, I want to be able to have claps displayed automatically for a story or comment. This clap will be visiually near the stories or comment  
+* As a logged in _or_ logged out user, I want to be able to have claps displayed automatically for a story or comment. This clap will be visually near the stories or comment  
   * When I'm on the `/stories/:id` page:
-    * I can view the all automatically see all claps attached to that story or comment.
-      * So that I can see the enthusian of the community for that story or comment.
+    * I can view them all automatically and see all claps attached to that story or comment.
+      * So that I can see the enthusiasm of the community for that story or comment.
+    * I also have the option to click on the number of claps to view all the followers who have clapped on this story
 
-### Delete Claps 
+### Delete appluads / Undo Appluad 
 
-* As a logged-in user, I want to be able to delete my clap by clicking on the highlighted clap icon button associated with the comment or story somewhere on the story page.
+* As a logged-in user, I want to be able to delete/undo applaud my clap by clicking on the highlighted clap icon button associated with the comment or story somewhere on the story page.
   * When I'm on the `/stories/:id` page:
-    * I can click the highlighted clap icon to permanently remove my clap.
+    * I can click the three dots on the right top corner in the nav bar of the story and choose undo applaud option from the drop down menu  icon to permanently remove my clap.
       * So that when I change my mind about the story or comment I can easily remove it 
 
 ## Followers 
 
-### 
+### follow 
+* As a logged in user I want to be able to follow other users
+    *When I’m on the `/user/:id` page
+       *The follow button is automatically visible next to the author's name when the `/user/:id` page is loaded. Once button clicked, the 
+        follow becomes  following, confirming that I am now following that user
+       *I’d like to follow so that I can show my support to the author as well as support for the content this user/author is creating. 
+           Depending on who I follow, my recommended for me categories is influenced by the type of content say author is producing  
+### un-follow 
+* As a logged in user I want to be able to unfollow a user I decide to no longer support 
+    *When i’m on the `/user/:id`
+      *The following is automatically visible next to the author’s name whom I had followed previously. Once I click the following button, it is reverted back to the follow option giving me the option  to follow again at a later time 
+      *This gives me the option to choose who I want to continue to follow or not. Altering my recommended for me categories
+### block-user
+*As a logged in user, I want the option to block user if I feel the need to. 
+    *When i’m on the `/user/:id` 
+    *The block user button is accessible when accessing the author page 
+    *this  gives me the opportunity to create a safe space
 
+### view followers 
+* As a logged in user or demo user, I want to be able to see the amount of followers another user/author has. 
+    * When I’m on the `users/:id` page or the `user/about/:id`
+    *The amount of followers is displayed next to the follow or following button. When clicked I am directed to a new page 
+     `user/:id/following` where I can view all the followers for this user/author 
+    * This gives me a way to judge how popular an author is and thus potentially prompting me to explore the author's content. 	## view 
+    following 
+* As a logged in user or demo user, I want to be able to see the amount of users the author in question is following 
+When i’m on the users/:id/about/` The amount of users the author is following is displayed next to the amount of followers the users has 
+This allows me to explore what user this author is inspired by
