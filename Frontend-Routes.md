@@ -4,7 +4,7 @@
 
 ### Log in page
 
-This page displays a log in form
+This page displays a login form
 
 * `GET /login`
 * `POST /login`
@@ -26,13 +26,13 @@ This page displays the ten most recent FauxTweets and their FauxLikes, as well a
 * `POST /fauxtweets/:id/fauxlikes`
 * `DELETE /fauxtweets/:id/fauxlikes`
 
-## `/fauxtweets`
+## `/Stories`
 
-This page displays a form with which a logged in user can craft a new FauxTweet, as well as a navigation bar with login/signup or logout buttons.
+This page displays a form with which a logged in user can craft a new Story, as well as a navigation bar with login/signup or logout buttons.
 
-* `POST /fauxtweets`
+* `POST /stories`
 
-## `/fauxtweets/:id`
+## `/stories/:id`
 
 This page displays individual FauxTweets with associated FauxComments and FauxLikes, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the FauxTweet, this page also displays an update and delete button.  Logged in users can FauxLike the FauxTweet and FauxComments on this page, and can post FauxComments.  The logged in owners of those FauxComments can update or delete them.
 
