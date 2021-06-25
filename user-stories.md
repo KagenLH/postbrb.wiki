@@ -103,7 +103,7 @@
       * If I want to see the most relevent comment, there is a dropdown where I can select most relevent. If I want to see the most recent comment, I 
      can select most recent from the drop down. Based on my selection from the drop down, the comments will be reorganize in the order I selected.
     * you can see who posted the comment based on the usernames.    
-    * I can also see the comment I wrote, If I posted a comment on that story. I can tell if it is my comment by my username and the `you` next to my 
+    * I can also see the comment I wrote if I posted a comment on that story. I can tell if it is my comment by my username and the `you` next to my 
       username to indicate that it is my comment.
 
 ### Updating Comment
