@@ -35,7 +35,7 @@ This page displays the five most recent stories and their claps, as well as a na
 
 ## `/user/stories`
 
-This page displays a form with which a logged in user can craft a new Story, as well as a navigation bar with login/signup or logout buttons. If the user changes their mind, they can tap cancel and be redirected to the main page.
+This page displays a form with which a logged in user can craft a new Story, as well as a navigation bar with logout button. If the user changes their mind, they can tap cancel and be redirected to the main page.
 
 * `POST /stories` 
 * `GET /`                return to home page, cancel button
@@ -44,7 +44,7 @@ This page displays a form with which a logged in user can craft a new Story, as 
 
 ## `/stories/:id`
 
-This page displays individual stories with associated comments and claps, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the story, this page also displays an update and delete button.  Logged in users can clap the story and comments on this page, and can post comments.  The logged in owners of those comments can update or delete them. 
+This page displays individual stories with associated comments and claps, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the story, this page also displays an update and delete button. Logged in users can clap the story and comments on this page, and can post comments. The logged in owners of those comments can update or delete them. 
 
 * `GET /user/login`         log in
 * `GET /user/signup`        sign up
