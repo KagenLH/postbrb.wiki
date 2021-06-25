@@ -80,5 +80,5 @@ This page displays an individual user with associated stories and followers, as 
 
 API 
 
-* `PATCH /users/:id/follow`
-* `PATCH /users/:id/follow/undo`
+* `PATCH /api/users/:id/follow`
+* `PATCH /api/users/:id/follow/undo`
