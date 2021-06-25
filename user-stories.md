@@ -174,10 +174,12 @@
 ### view followers 
 
 * As a logged-in user or demo user, I want to be able to see the number of followers another user/author has. 
-    * When I’m on the `users/:id` page or the `user/about/:id`
-    *The amount of followers is displayed next to the follow or following button. When clicked I am directed to a new page 
-     `user/:id/following` where I can view all the followers for this user/author 
-    * This gives me a way to judge how popular an author is and thus potentially prompting me to explore the author's content. 	
+    * When I’m on the `users/:id` page or the `users/about/:id`
+        *The amount of followers is displayed next to the follow or following button. When clicked I am 
+          directed to a new page  `user/:id/following` where I can view all the followers for this user/author 
+     
+         * This gives me a way to judge how popular an author is and thus potentially prompting me to explore 
+           the author's content. 	
 
 ### block-user // optional 
 
