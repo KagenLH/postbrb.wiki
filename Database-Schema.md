@@ -6,6 +6,7 @@
 | id            | integer   | not null, primary key |
 | email         | string    | not null, unique      |
 | password      | string    | not null              |
+| avatarUrl     | string    | not null              |
 
 
 
