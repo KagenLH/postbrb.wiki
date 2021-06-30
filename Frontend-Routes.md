@@ -14,5 +14,7 @@
 
 ## `/stories`
 * `GET /stories/new`       (logged in)
-* `GET /stories/:id`        view that exact story
 * `POST /stories/new` 
+* `GET /stories
+* `GET /stories/:id`        view that exact story
+
